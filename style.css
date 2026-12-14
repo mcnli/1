@@ -16,7 +16,7 @@ body {
   justify-content: center;
   text-align: left;
   font-family: arial, sans-serif;
-  font-size: smaller;
+  font-size: medium;
   font-style: normal;
   color: var(--foreground);
   gap: 1rem;
@@ -34,7 +34,7 @@ body {
   justify-content: center;
   text-align: left;
   font-family: arial, sans-serif;
-  font-size: smaller;
+  font-size: medium;
   font-style: normal;
   color: var(--foreground);
   padding: 40px;
